@@ -4,7 +4,6 @@ Full stack developer in Cairo. I build and ship real products, end to end.
 
 - 🛠️ Building **[Ateeq](https://ateeqsys.tech)**, a management system for perfume shops: inventory by the gram, point of sale, multi-branch stock and staff permissions. I designed, built, deployed and sell it myself. ([showcase](https://github.com/ismailAlii/ateeq-showcase))
 - 💼 Previously at **Line Media**, working on Keep, a multi-tenant platform for managing companies, employees and meetings (role-based permissions, meeting scheduling, QR/NFC employee cards).
-- 🌱 Currently learning cloud and DevOps.
 
 **Stack:** React · TypeScript · Node.js · Express · MongoDB · Astro · Material UI
 
