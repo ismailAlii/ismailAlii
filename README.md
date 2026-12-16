@@ -9,4 +9,4 @@ Full stack developer in Cairo. I build and ship real products, end to end.
 
 **Open to** Full Stack, Frontend and Backend roles, in Cairo or remote.
 
-📫 [LinkedIn]([https://www.linkedin.com/in/ismail-ali-3a3888202](https://www.linkedin.com/in/ismail-ali-mansour)) · Ismail.ali.mans@gmail.com
+📫 [LinkedIn](https://www.linkedin.com/in/ismail-ali-mansour) · Ismail.ali.mans@gmail.com
